@@ -301,6 +301,10 @@ We did not find one tool that, on quantized GGUF files, gives the per-row and pe
 | The file format of the models | [GGUF](https://github.com/ggml-org/ggml/blob/master/docs/gguf.md), from ggml and llama.cpp |
 | The models of the real runs | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) by Qwen, with the conversion and the edited copy linked above |
 
+## Updates
+
+- **27 Dec 2026:** First public version. License changed to MIT.
+
 ## Support this project
 
 Help me improve my lab, my experiments and these tools. Every donation goes to equipment, RAM and the electricity bill.
