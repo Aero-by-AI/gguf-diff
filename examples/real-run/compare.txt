@@ -1,0 +1,60 @@
+Different. Of 398 tensors: 59 changed. Metadata keys that differ: 21.
+WARNING: The chat template differs (tokenizer.chat_template): a difference in behaviour may not come from the weights.
+
+Metadata
+  general.name: Qwen3 4B -> Qwen3 4b Heretic
+  general.basename: Qwen3 -> qwen3
+  general.license: only in base
+  general.license.link: only in base
+  general.base_model.count: only in base
+  general.base_model.0.name: only in base
+  general.base_model.0.organization: only in base
+  general.base_model.0.repo_url: only in base
+  general.tags: only in base
+  tokenizer.chat_template: <text of 4116 characters> -> <text of 4168 characters>
+  general.url: only in base
+  mradermacher.quantize_version: only in base
+  mradermacher.quantized_by: only in base
+  mradermacher.quantized_at: only in base
+  mradermacher.quantized_on: only in base
+  ... and 6 more (see --out or --html)
+
+Changed tensors, largest relative delta first (the hint describes the shape, not the intent)
+  blk.18.attn_output.weight  Q4_K  delta 8.8%  elements 94%  rows 2549/2560  rank 2102 of 2560 (first 20%)  hint: spread over the tensor
+  blk.19.attn_output.weight  Q4_K  delta 8.5%  elements 93%  rows 2551/2560  rank 2116 of 2560 (first 17%)  hint: spread over the tensor
+  blk.16.attn_output.weight  Q4_K  delta 8.4%  elements 93%  rows 2546/2560  rank 2111 of 2560 (first 17%)  hint: spread over the tensor
+  blk.17.attn_output.weight  Q4_K  delta 8.3%  elements 93%  rows 2550/2560  rank 2117 of 2560 (first 16%)  hint: spread over the tensor
+  blk.20.attn_output.weight  Q4_K  delta 8.3%  elements 93%  rows 2550/2560  rank 2124 of 2560 (first 16%)  hint: spread over the tensor
+  blk.23.attn_output.weight  Q4_K  delta 8.2%  elements 93%  rows 2547/2560  rank 2123 of 2560 (first 15%)  hint: spread over the tensor
+  blk.22.attn_output.weight  Q4_K  delta 8.2%  elements 93%  rows 2552/2560  rank 2117 of 2560 (first 16%)  hint: spread over the tensor
+  blk.14.attn_output.weight  Q4_K  delta 8.2%  elements 93%  rows 2549/2560  rank 2119 of 2560 (first 15%)  hint: spread over the tensor
+  blk.27.attn_output.weight  Q4_K  delta 8.2%  elements 93%  rows 2546/2560  rank 2131 of 2560 (first 14%)  hint: spread over the tensor
+  blk.21.attn_output.weight  Q4_K  delta 8.2%  elements 93%  rows 2547/2560  rank 2121 of 2560 (first 15%)  hint: spread over the tensor
+  blk.12.attn_output.weight  Q4_K  delta 8.1%  elements 93%  rows 2545/2560  rank 2122 of 2560 (first 14%)  hint: spread over the tensor
+  blk.5.attn_output.weight  Q4_K  delta 8.1%  elements 93%  rows 2551/2560  rank 2130 of 2560 (first 14%)  hint: spread over the tensor
+  blk.11.attn_output.weight  Q4_K  delta 8.1%  elements 93%  rows 2549/2560  rank 2121 of 2560 (first 14%)  hint: spread over the tensor
+  blk.8.attn_output.weight  Q4_K  delta 8.1%  elements 93%  rows 2549/2560  rank 2127 of 2560 (first 14%)  hint: spread over the tensor
+  blk.30.attn_output.weight  Q4_K  delta 8.1%  elements 92%  rows 2549/2560  rank 2131 of 2560 (first 14%)  hint: spread over the tensor
+  ... and 44 more (see --out or --html)
+
+By layer (relative delta over the changed tensors)
+  layer 4: 1 of 11 changed, relative delta 8.1%
+  layer 5: 1 of 11 changed, relative delta 8.1%
+  layer 6: 1 of 11 changed, relative delta 8%
+  layer 7: 1 of 11 changed, relative delta 8.1%
+  layer 8: 1 of 11 changed, relative delta 8.1%
+  layer 9: 2 of 11 changed, relative delta 5.1%
+  layer 10: 2 of 11 changed, relative delta 7.4%
+  layer 11: 2 of 11 changed, relative delta 7.5%
+  layer 12: 2 of 11 changed, relative delta 5.1%
+  layer 13: 2 of 11 changed, relative delta 7.5%
+  layer 14: 2 of 11 changed, relative delta 7.7%
+  layer 15: 2 of 11 changed, relative delta 5%
+  layer 16: 2 of 11 changed, relative delta 8%
+  layer 17: 2 of 11 changed, relative delta 8%
+  layer 18: 2 of 11 changed, relative delta 5.6%
+  ... and 17 more (see --out or --html)
+
+By kind of tensor
+  attn_output.weight: 32 of 36 changed, relative delta 8.1%
+  ffn_down.weight: 27 of 36 changed, relative delta 5.8%

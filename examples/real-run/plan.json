@@ -1,0 +1,256 @@
+{
+ "base": "/tmp/gguf-diff/models/Qwen3-4B.Q4_K_M.gguf",
+ "variant": "/tmp/gguf-diff/models/qwen3-4b-heretic-Q4_K_M.gguf",
+ "swappable": [
+  "blk.4.attn_output.weight",
+  "blk.5.attn_output.weight",
+  "blk.6.attn_output.weight",
+  "blk.7.attn_output.weight",
+  "blk.8.attn_output.weight",
+  "blk.9.attn_output.weight",
+  "blk.9.ffn_down.weight",
+  "blk.10.attn_output.weight",
+  "blk.10.ffn_down.weight",
+  "blk.11.attn_output.weight",
+  "blk.11.ffn_down.weight",
+  "blk.12.attn_output.weight",
+  "blk.12.ffn_down.weight",
+  "blk.13.attn_output.weight",
+  "blk.13.ffn_down.weight",
+  "blk.14.attn_output.weight",
+  "blk.14.ffn_down.weight",
+  "blk.15.attn_output.weight",
+  "blk.15.ffn_down.weight",
+  "blk.16.attn_output.weight",
+  "blk.16.ffn_down.weight",
+  "blk.17.attn_output.weight",
+  "blk.17.ffn_down.weight",
+  "blk.18.attn_output.weight",
+  "blk.18.ffn_down.weight",
+  "blk.19.attn_output.weight",
+  "blk.19.ffn_down.weight",
+  "blk.20.attn_output.weight",
+  "blk.20.ffn_down.weight",
+  "blk.21.attn_output.weight",
+  "blk.21.ffn_down.weight",
+  "blk.22.attn_output.weight",
+  "blk.22.ffn_down.weight",
+  "blk.23.attn_output.weight",
+  "blk.23.ffn_down.weight",
+  "blk.24.attn_output.weight",
+  "blk.24.ffn_down.weight",
+  "blk.25.attn_output.weight",
+  "blk.25.ffn_down.weight",
+  "blk.26.attn_output.weight",
+  "blk.26.ffn_down.weight",
+  "blk.27.attn_output.weight",
+  "blk.27.ffn_down.weight",
+  "blk.28.attn_output.weight",
+  "blk.28.ffn_down.weight",
+  "blk.29.attn_output.weight",
+  "blk.29.ffn_down.weight",
+  "blk.30.attn_output.weight",
+  "blk.30.ffn_down.weight",
+  "blk.31.attn_output.weight",
+  "blk.31.ffn_down.weight",
+  "blk.32.attn_output.weight",
+  "blk.32.ffn_down.weight",
+  "blk.33.attn_output.weight",
+  "blk.33.ffn_down.weight",
+  "blk.34.attn_output.weight",
+  "blk.34.ffn_down.weight",
+  "blk.35.attn_output.weight",
+  "blk.35.ffn_down.weight"
+ ],
+ "by_layer": {
+  "4": [
+   "blk.4.attn_output.weight"
+  ],
+  "5": [
+   "blk.5.attn_output.weight"
+  ],
+  "6": [
+   "blk.6.attn_output.weight"
+  ],
+  "7": [
+   "blk.7.attn_output.weight"
+  ],
+  "8": [
+   "blk.8.attn_output.weight"
+  ],
+  "9": [
+   "blk.9.attn_output.weight",
+   "blk.9.ffn_down.weight"
+  ],
+  "10": [
+   "blk.10.attn_output.weight",
+   "blk.10.ffn_down.weight"
+  ],
+  "11": [
+   "blk.11.attn_output.weight",
+   "blk.11.ffn_down.weight"
+  ],
+  "12": [
+   "blk.12.attn_output.weight",
+   "blk.12.ffn_down.weight"
+  ],
+  "13": [
+   "blk.13.attn_output.weight",
+   "blk.13.ffn_down.weight"
+  ],
+  "14": [
+   "blk.14.attn_output.weight",
+   "blk.14.ffn_down.weight"
+  ],
+  "15": [
+   "blk.15.attn_output.weight",
+   "blk.15.ffn_down.weight"
+  ],
+  "16": [
+   "blk.16.attn_output.weight",
+   "blk.16.ffn_down.weight"
+  ],
+  "17": [
+   "blk.17.attn_output.weight",
+   "blk.17.ffn_down.weight"
+  ],
+  "18": [
+   "blk.18.attn_output.weight",
+   "blk.18.ffn_down.weight"
+  ],
+  "19": [
+   "blk.19.attn_output.weight",
+   "blk.19.ffn_down.weight"
+  ],
+  "20": [
+   "blk.20.attn_output.weight",
+   "blk.20.ffn_down.weight"
+  ],
+  "21": [
+   "blk.21.attn_output.weight",
+   "blk.21.ffn_down.weight"
+  ],
+  "22": [
+   "blk.22.attn_output.weight",
+   "blk.22.ffn_down.weight"
+  ],
+  "23": [
+   "blk.23.attn_output.weight",
+   "blk.23.ffn_down.weight"
+  ],
+  "24": [
+   "blk.24.attn_output.weight",
+   "blk.24.ffn_down.weight"
+  ],
+  "25": [
+   "blk.25.attn_output.weight",
+   "blk.25.ffn_down.weight"
+  ],
+  "26": [
+   "blk.26.attn_output.weight",
+   "blk.26.ffn_down.weight"
+  ],
+  "27": [
+   "blk.27.attn_output.weight",
+   "blk.27.ffn_down.weight"
+  ],
+  "28": [
+   "blk.28.attn_output.weight",
+   "blk.28.ffn_down.weight"
+  ],
+  "29": [
+   "blk.29.attn_output.weight",
+   "blk.29.ffn_down.weight"
+  ],
+  "30": [
+   "blk.30.attn_output.weight",
+   "blk.30.ffn_down.weight"
+  ],
+  "31": [
+   "blk.31.attn_output.weight",
+   "blk.31.ffn_down.weight"
+  ],
+  "32": [
+   "blk.32.attn_output.weight",
+   "blk.32.ffn_down.weight"
+  ],
+  "33": [
+   "blk.33.attn_output.weight",
+   "blk.33.ffn_down.weight"
+  ],
+  "34": [
+   "blk.34.attn_output.weight",
+   "blk.34.ffn_down.weight"
+  ],
+  "35": [
+   "blk.35.attn_output.weight",
+   "blk.35.ffn_down.weight"
+  ]
+ },
+ "by_kind": {
+  "attn_output.weight": [
+   "blk.4.attn_output.weight",
+   "blk.5.attn_output.weight",
+   "blk.6.attn_output.weight",
+   "blk.7.attn_output.weight",
+   "blk.8.attn_output.weight",
+   "blk.9.attn_output.weight",
+   "blk.10.attn_output.weight",
+   "blk.11.attn_output.weight",
+   "blk.12.attn_output.weight",
+   "blk.13.attn_output.weight",
+   "blk.14.attn_output.weight",
+   "blk.15.attn_output.weight",
+   "blk.16.attn_output.weight",
+   "blk.17.attn_output.weight",
+   "blk.18.attn_output.weight",
+   "blk.19.attn_output.weight",
+   "blk.20.attn_output.weight",
+   "blk.21.attn_output.weight",
+   "blk.22.attn_output.weight",
+   "blk.23.attn_output.weight",
+   "blk.24.attn_output.weight",
+   "blk.25.attn_output.weight",
+   "blk.26.attn_output.weight",
+   "blk.27.attn_output.weight",
+   "blk.28.attn_output.weight",
+   "blk.29.attn_output.weight",
+   "blk.30.attn_output.weight",
+   "blk.31.attn_output.weight",
+   "blk.32.attn_output.weight",
+   "blk.33.attn_output.weight",
+   "blk.34.attn_output.weight",
+   "blk.35.attn_output.weight"
+  ],
+  "ffn_down.weight": [
+   "blk.9.ffn_down.weight",
+   "blk.10.ffn_down.weight",
+   "blk.11.ffn_down.weight",
+   "blk.12.ffn_down.weight",
+   "blk.13.ffn_down.weight",
+   "blk.14.ffn_down.weight",
+   "blk.15.ffn_down.weight",
+   "blk.16.ffn_down.weight",
+   "blk.17.ffn_down.weight",
+   "blk.18.ffn_down.weight",
+   "blk.19.ffn_down.weight",
+   "blk.20.ffn_down.weight",
+   "blk.21.ffn_down.weight",
+   "blk.22.ffn_down.weight",
+   "blk.23.ffn_down.weight",
+   "blk.24.ffn_down.weight",
+   "blk.25.ffn_down.weight",
+   "blk.26.ffn_down.weight",
+   "blk.27.ffn_down.weight",
+   "blk.28.ffn_down.weight",
+   "blk.29.ffn_down.weight",
+   "blk.30.ffn_down.weight",
+   "blk.31.ffn_down.weight",
+   "blk.32.ffn_down.weight",
+   "blk.33.ffn_down.weight",
+   "blk.34.ffn_down.weight",
+   "blk.35.ffn_down.weight"
+  ]
+ },
+ "not_swappable": []
+}

@@ -1,0 +1,25 @@
+27 suspect tensors in 500 examined.
+1 with a score over 75, the range of gross damage.
+
+Suspect tensors, highest score first (the limit is 6)
+     102.4  blk.1.ssm_beta_alpha.weight  BF16  the weakest direction is much smaller than the next one (sign of a removed direction)
+      53.4  blk.0.ssm_beta_alpha.weight  BF16  row sizes do not follow the profile of the family
+      40.1  blk.10.ssm_beta_alpha.weight  BF16  row sizes do not follow the profile of the family
+      23.1  blk.2.ssm_beta_alpha.weight  BF16  the weakest direction is much smaller than the next one (sign of a removed direction)
+      16.2  blk.0.ffn_up_shexp.weight  Q8_0  typical size of the weights is out of line with the family
+      15.8  blk.0.hc_ffn_down_inject.weight  BF16  the weakest direction is much smaller than the next one (sign of a removed direction)
+      14.0  blk.33.ssm_out.weight  Q8_0  the weakest direction is much smaller than the middle one
+      12.4  blk.14.hc_ffn_down_inject.weight  BF16  the weakest direction is much smaller than the next one (sign of a removed direction)
+      11.7  blk.38.ssm_out.weight  Q8_0  the weakest direction is much smaller than the middle one
+      11.6  blk.0.ffn_down_shexp.weight  Q8_0  typical size of the weights is out of line with the family
+      10.0  blk.0.hc_ffn_up.weight  BF16  row sizes do not follow the profile of the family
+       9.6  blk.4.ffn_down_shexp.weight  Q8_0  the weakest direction is much smaller than the next one (sign of a removed direction)
+       9.1  blk.2.ffn_gate_shexp.weight  Q8_0  many exact zeros
+       9.1  blk.2.ffn_up_shexp.weight  Q8_0  many exact zeros
+       8.0  blk.38.hc_ffn_down_inject.weight  BF16  the weakest direction is much smaller than the next one (sign of a removed direction)
+  ... and 12 more (see --out or --html)
+
+382 tensors not examined
+       373  not a 2-D matrix
+         6  outside the layers: no family to compare with
+         3  only 1 usable layer; 5 are needed

@@ -1,0 +1,6137 @@
+{
+ "base": "/tmp/gguf-diff/models/Qwen3-4B.Q4_K_M.gguf",
+ "variant": "/tmp/gguf-diff/models/qwen3-4b-heretic-Q4_K_M.gguf",
+ "identical": false,
+ "counts": {
+  "same": 339,
+  "changed": 59
+ },
+ "metadata": [
+  {
+   "key": "general.name",
+   "status": "differs",
+   "base": "Qwen3 4B",
+   "variant": "Qwen3 4b Heretic"
+  },
+  {
+   "key": "general.basename",
+   "status": "differs",
+   "base": "Qwen3",
+   "variant": "qwen3"
+  },
+  {
+   "key": "general.license",
+   "status": "only_in_base",
+   "base": "apache-2.0",
+   "variant": null
+  },
+  {
+   "key": "general.license.link",
+   "status": "only_in_base",
+   "base": "https://huggingface.co/Qwen/Qwen3-4B/blob/main/LICENSE",
+   "variant": null
+  },
+  {
+   "key": "general.base_model.count",
+   "status": "only_in_base",
+   "base": 1,
+   "variant": null
+  },
+  {
+   "key": "general.base_model.0.name",
+   "status": "only_in_base",
+   "base": "Qwen3 4B Base",
+   "variant": null
+  },
+  {
+   "key": "general.base_model.0.organization",
+   "status": "only_in_base",
+   "base": "Qwen",
+   "variant": null
+  },
+  {
+   "key": "general.base_model.0.repo_url",
+   "status": "only_in_base",
+   "base": "https://huggingface.co/Qwen/Qwen3-4B-Base",
+   "variant": null
+  },
+  {
+   "key": "general.tags",
+   "status": "only_in_base",
+   "base": "<list of 1>",
+   "variant": null
+  },
+  {
+   "key": "tokenizer.chat_template",
+   "status": "differs",
+   "base": "<text of 4116 characters>",
+   "variant": "<text of 4168 characters>"
+  },
+  {
+   "key": "general.url",
+   "status": "only_in_base",
+   "base": "https://huggingface.co/mradermacher/Qwen3-4B-GGUF",
+   "variant": null
+  },
+  {
+   "key": "mradermacher.quantize_version",
+   "status": "only_in_base",
+   "base": "2",
+   "variant": null
+  },
+  {
+   "key": "mradermacher.quantized_by",
+   "status": "only_in_base",
+   "base": "mradermacher",
+   "variant": null
+  },
+  {
+   "key": "mradermacher.quantized_at",
+   "status": "only_in_base",
+   "base": "2025-04-29T17:01:53+02:00",
+   "variant": null
+  },
+  {
+   "key": "mradermacher.quantized_on",
+   "status": "only_in_base",
+   "base": "leia",
+   "variant": null
+  },
+  {
+   "key": "general.source.url",
+   "status": "only_in_base",
+   "base": "https://huggingface.co/Qwen/Qwen3-4B",
+   "variant": null
+  },
+  {
+   "key": "mradermacher.convert_type",
+   "status": "only_in_base",
+   "base": "hf",
+   "variant": null
+  },
+  {
+   "key": "general.sampling.top_k",
+   "status": "only_in_variant",
+   "base": null,
+   "variant": 20
+  },
+  {
+   "key": "general.sampling.top_p",
+   "status": "only_in_variant",
+   "base": null,
+   "variant": 0.949999988079071
+  },
+  {
+   "key": "general.sampling.temp",
+   "status": "only_in_variant",
+   "base": null,
+   "variant": 0.6000000238418579
+  },
+  {
+   "key": "general.finetune",
+   "status": "only_in_variant",
+   "base": null,
+   "variant": "heretic"
+  }
+ ],
+ "warnings": [
+  "The chat template differs (tokenizer.chat_template): a difference in behaviour may not come from the weights."
+ ],
+ "max_svd": 16000000,
+ "tensors": [
+  {
+   "name": "output_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "token_embd.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    151936
+   ],
+   "bytes": 319065600,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_output.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.ffn_down.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_output.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.ffn_down.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_output.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.ffn_down.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.2.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_output.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.ffn_down.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.034941465193154,
+    "base_norm": 74.9562113875604,
+    "relative": 0.08051289350777809,
+    "largest": 0.05451488494873047,
+    "elements_changed": 0.9266898155212402,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2544,
+    "cols_changed": 4096,
+    "top_row": 0.004616250335280243,
+    "top_rows": 0.035943380651705964,
+    "top_rows_n": 25,
+    "top_col": 0.000825040519852546,
+    "top_cols": 0.024197114535136,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.1371965089383267,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.4.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.ffn_down.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.4.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.853527919434246,
+    "base_norm": 72.31938379905172,
+    "relative": 0.08093995844459892,
+    "largest": 0.042087554931640625,
+    "elements_changed": 0.9298164367675781,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2551,
+    "cols_changed": 4096,
+    "top_row": 0.005259305088725068,
+    "top_rows": 0.03622858782838909,
+    "top_rows_n": 25,
+    "top_col": 0.0009506167587806263,
+    "top_cols": 0.02567816762606731,
+    "top_cols_n": 40,
+    "rank": 2130,
+    "first_share": 0.1412709497266481,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.5.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.ffn_down.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.5.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.968673719871817,
+    "base_norm": 74.57864724965434,
+    "relative": 0.08003193863106013,
+    "largest": 0.063507080078125,
+    "elements_changed": 0.9253921508789062,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.005872336734718124,
+    "top_rows": 0.03437905908865449,
+    "top_rows_n": 25,
+    "top_col": 0.0011630302484463941,
+    "top_cols": 0.02592830888590514,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.14233162955022702,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.6.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.ffn_down.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.6.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.9448492590565465,
+    "base_norm": 73.70082532718298,
+    "relative": 0.0806619089089619,
+    "largest": 0.05151987075805664,
+    "elements_changed": 0.9261013984680175,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2545,
+    "cols_changed": 4096,
+    "top_row": 0.0034471734786525256,
+    "top_rows": 0.033566162056918744,
+    "top_rows_n": 25,
+    "top_col": 0.0013287690807479535,
+    "top_cols": 0.026398343498031506,
+    "top_cols_n": 40,
+    "rank": 2125,
+    "first_share": 0.13813124164613058,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.7.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.ffn_down.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.7.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.092770333392733,
+    "base_norm": 75.45302250504908,
+    "relative": 0.08074918845013829,
+    "largest": 0.035561561584472656,
+    "elements_changed": 0.925016212463379,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2549,
+    "cols_changed": 4096,
+    "top_row": 0.0033985676257900755,
+    "top_rows": 0.03143421782512877,
+    "top_rows_n": 25,
+    "top_col": 0.0009175972029651816,
+    "top_cols": 0.02509310610823756,
+    "top_cols_n": 40,
+    "rank": 2127,
+    "first_share": 0.13778558610020447,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.8.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.ffn_down.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.8.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.9725674389843535,
+    "base_norm": 74.75766876626342,
+    "relative": 0.0798923714121975,
+    "largest": 0.06659412384033203,
+    "elements_changed": 0.9243441581726074,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.004204264188076731,
+    "top_rows": 0.032327267203598894,
+    "top_rows_n": 25,
+    "top_col": 0.0009049721843100283,
+    "top_cols": 0.02653610948212575,
+    "top_cols_n": 40,
+    "rank": 2122,
+    "first_share": 0.1334741225074794,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.9.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.118206214917103,
+    "base_norm": 108.6618012023941,
+    "relative": 0.028696434077225663,
+    "largest": 0.014834403991699219,
+    "elements_changed": 0.7211611697548315,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.004508033590278078,
+    "top_rows": 0.052841455877660454,
+    "top_rows_n": 25,
+    "top_col": 0.0008950373531788372,
+    "top_cols": 0.04778016690070802,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.9.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.9.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.100012350812383,
+    "base_norm": 76.22685583948669,
+    "relative": 0.08002445179763643,
+    "largest": 0.04410076141357422,
+    "elements_changed": 0.9260555267333984,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2546,
+    "cols_changed": 4096,
+    "top_row": 0.005110758109811275,
+    "top_rows": 0.033528625156433296,
+    "top_rows_n": 25,
+    "top_col": 0.001059035876257913,
+    "top_cols": 0.028569866672830055,
+    "top_cols_n": 40,
+    "rank": 2122,
+    "first_share": 0.13581922842614705,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.10.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 7.9685731128104464,
+    "base_norm": 111.40005523325381,
+    "relative": 0.07153114148934249,
+    "largest": 0.07532310485839844,
+    "elements_changed": 0.8884466070877878,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2549,
+    "cols_changed": 9728,
+    "top_row": 0.0038840610294924374,
+    "top_rows": 0.02855780696857647,
+    "top_rows_n": 25,
+    "top_col": 0.00030881662780526617,
+    "top_cols": 0.021806428157329746,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.10.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.10.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.089155915655996,
+    "base_norm": 75.34464478928622,
+    "relative": 0.08081736840999557,
+    "largest": 0.05854511260986328,
+    "elements_changed": 0.9263531684875488,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2549,
+    "cols_changed": 4096,
+    "top_row": 0.004233272274675208,
+    "top_rows": 0.03172047226167952,
+    "top_rows_n": 25,
+    "top_col": 0.0012021568131629931,
+    "top_cols": 0.028732051304922072,
+    "top_cols_n": 40,
+    "rank": 2121,
+    "first_share": 0.1407879704102697,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.11.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.236935416081367,
+    "base_norm": 113.93064295682483,
+    "relative": 0.07229780507078186,
+    "largest": 0.07942771911621094,
+    "elements_changed": 0.893319380910773,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.004083539442616074,
+    "top_rows": 0.02884832734359728,
+    "top_rows_n": 25,
+    "top_col": 0.0003943014910543455,
+    "top_cols": 0.022551929265099118,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.11.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.11.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.04800824994237,
+    "base_norm": 74.64418129865739,
+    "relative": 0.0810245104805129,
+    "largest": 0.07341957092285156,
+    "elements_changed": 0.9278424263000489,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2545,
+    "cols_changed": 4096,
+    "top_row": 0.004505786828796398,
+    "top_rows": 0.033135027325644655,
+    "top_rows_n": 25,
+    "top_col": 0.0010631186876613082,
+    "top_cols": 0.027081103843432274,
+    "top_cols_n": 40,
+    "rank": 2122,
+    "first_share": 0.14415602329446406,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.12.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.5179257772165156,
+    "base_norm": 115.24750562224229,
+    "relative": 0.030524962412180577,
+    "largest": 0.0194091796875,
+    "elements_changed": 0.7459071109169408,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.004973235596392031,
+    "top_rows": 0.056478740990993245,
+    "top_rows_n": 25,
+    "top_col": 0.0014529790339998625,
+    "top_cols": 0.05288909140842489,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.12.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.12.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.770933754670708,
+    "base_norm": 72.9233110235169,
+    "relative": 0.07913702317781003,
+    "largest": 0.03599262237548828,
+    "elements_changed": 0.9231619834899902,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2546,
+    "cols_changed": 4096,
+    "top_row": 0.0035967474782956335,
+    "top_rows": 0.030379639717695774,
+    "top_rows_n": 25,
+    "top_col": 0.0010270155104776884,
+    "top_cols": 0.026039465968816188,
+    "top_cols_n": 40,
+    "rank": 2123,
+    "first_share": 0.12801174963084883,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.13.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.567238947874756,
+    "base_norm": 115.91398039722465,
+    "relative": 0.07391031624067915,
+    "largest": 0.06831741333007812,
+    "elements_changed": 0.8945779499254729,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.004014328010728621,
+    "top_rows": 0.028910452022467628,
+    "top_rows_n": 25,
+    "top_col": 0.00043101992077287216,
+    "top_cols": 0.02348650478250142,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.13.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.13.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.910678525851118,
+    "base_norm": 71.95465855336032,
+    "relative": 0.08214448716295224,
+    "largest": 0.06218433380126953,
+    "elements_changed": 0.9312177658081054,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2549,
+    "cols_changed": 4096,
+    "top_row": 0.003868109293756547,
+    "top_rows": 0.03321663105176335,
+    "top_rows_n": 25,
+    "top_col": 0.001102169567881393,
+    "top_cols": 0.03198911152258162,
+    "top_cols_n": 40,
+    "rank": 2119,
+    "first_share": 0.15111427129881028,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.14.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.628678108740045,
+    "base_norm": 114.63626713457096,
+    "relative": 0.07527005479523231,
+    "largest": 0.08074951171875,
+    "elements_changed": 0.9013099268863075,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.004724232110089148,
+    "top_rows": 0.0304375979352317,
+    "top_rows_n": 25,
+    "top_col": 0.0006667485042377759,
+    "top_cols": 0.024461116212645836,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.14.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.14.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.6147077430115315,
+    "base_norm": 69.88604017873728,
+    "relative": 0.0803409054033054,
+    "largest": 0.037160396575927734,
+    "elements_changed": 0.9266998291015625,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2548,
+    "cols_changed": 4096,
+    "top_row": 0.004873644336871137,
+    "top_rows": 0.032753851884729894,
+    "top_rows_n": 25,
+    "top_col": 0.0008696730209707103,
+    "top_cols": 0.02480922382726452,
+    "top_cols_n": 40,
+    "rank": 2117,
+    "first_share": 0.13837681561232612,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.15.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.6829959843465256,
+    "base_norm": 113.71980570315087,
+    "relative": 0.03238658351176272,
+    "largest": 0.0245208740234375,
+    "elements_changed": 0.7573091205797697,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.005628063875978532,
+    "top_rows": 0.059553330145469555,
+    "top_rows_n": 25,
+    "top_col": 0.0010951213593685847,
+    "top_cols": 0.05944750121645992,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.15.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.15.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.058383920070038,
+    "base_norm": 71.95797530745426,
+    "relative": 0.08419336278132382,
+    "largest": 0.07787418365478516,
+    "elements_changed": 0.9342281341552734,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2546,
+    "cols_changed": 4096,
+    "top_row": 0.005037168662886094,
+    "top_rows": 0.03355789283213496,
+    "top_rows_n": 25,
+    "top_col": 0.001222172795522649,
+    "top_cols": 0.03199151803043719,
+    "top_cols_n": 40,
+    "rank": 2111,
+    "first_share": 0.16951552988765434,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.16.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.738586341188014,
+    "base_norm": 111.90028534952481,
+    "relative": 0.07809261892311273,
+    "largest": 0.07822608947753906,
+    "elements_changed": 0.9109756068179482,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.006585374395274333,
+    "top_rows": 0.034099744866545094,
+    "top_rows_n": 25,
+    "top_col": 0.0004899196148540672,
+    "top_cols": 0.027805081656786444,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.16.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.16.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.901858265752428,
+    "base_norm": 70.79537214585129,
+    "relative": 0.08336502919418984,
+    "largest": 0.0643768310546875,
+    "elements_changed": 0.9336847305297852,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2550,
+    "cols_changed": 4096,
+    "top_row": 0.005101101098597377,
+    "top_rows": 0.03595155447639152,
+    "top_rows_n": 25,
+    "top_col": 0.001097290646405593,
+    "top_cols": 0.03052257993296966,
+    "top_cols_n": 40,
+    "rank": 2117,
+    "first_share": 0.15956982418472784,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.17.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.802517770213763,
+    "base_norm": 112.23880611314782,
+    "relative": 0.07842668748044197,
+    "largest": 0.06572341918945312,
+    "elements_changed": 0.9118804530093544,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.004825629882064279,
+    "top_rows": 0.03174289039669574,
+    "top_rows_n": 25,
+    "top_col": 0.0008588220839572061,
+    "top_cols": 0.027287687607593085,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.17.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.17.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.216266248455138,
+    "base_norm": 70.69687179827716,
+    "relative": 0.08792844846363662,
+    "largest": 0.04661893844604492,
+    "elements_changed": 0.941225814819336,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2549,
+    "cols_changed": 4096,
+    "top_row": 0.0042452666552172565,
+    "top_rows": 0.03596318837674568,
+    "top_rows_n": 25,
+    "top_col": 0.002521072820194284,
+    "top_cols": 0.043251690581288936,
+    "top_cols_n": 40,
+    "rank": 2102,
+    "first_share": 0.20487625349307792,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.18.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 4.056395691421877,
+    "base_norm": 112.18273449814649,
+    "relative": 0.03615882345503798,
+    "largest": 0.0233154296875,
+    "elements_changed": 0.7827990883275082,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2553,
+    "cols_changed": 9728,
+    "top_row": 0.005492852201438789,
+    "top_rows": 0.06536431273686515,
+    "top_rows_n": 25,
+    "top_col": 0.004227634310601421,
+    "top_cols": 0.097090120308279,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.18.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.18.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.030711169159927,
+    "base_norm": 71.36000526955802,
+    "relative": 0.08451108077107462,
+    "largest": 0.04184675216674805,
+    "elements_changed": 0.9343347549438477,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2551,
+    "cols_changed": 4096,
+    "top_row": 0.0038873836624669597,
+    "top_rows": 0.03692743638036354,
+    "top_rows_n": 25,
+    "top_col": 0.0018402039398579385,
+    "top_cols": 0.03264576305777605,
+    "top_cols_n": 40,
+    "rank": 2116,
+    "first_share": 0.1713334349802619,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.19.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.892521316203045,
+    "base_norm": 112.10602711896549,
+    "relative": 0.07932241954097985,
+    "largest": 0.07630348205566406,
+    "elements_changed": 0.913887505782278,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2548,
+    "cols_changed": 9728,
+    "top_row": 0.00488415519087707,
+    "top_rows": 0.03148709968869834,
+    "top_rows_n": 25,
+    "top_col": 0.0008996794771628071,
+    "top_cols": 0.03066367360008171,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.19.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.19.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.795199534524227,
+    "base_norm": 69.723555029219,
+    "relative": 0.08311681084097958,
+    "largest": 0.04890632629394531,
+    "elements_changed": 0.9327454566955566,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2550,
+    "cols_changed": 4096,
+    "top_row": 0.004735248472214045,
+    "top_rows": 0.03217976480289625,
+    "top_rows_n": 25,
+    "top_col": 0.0013184110562866765,
+    "top_cols": 0.03284756276384828,
+    "top_cols_n": 40,
+    "rank": 2124,
+    "first_share": 0.15731391607842665,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.20.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.849477233280894,
+    "base_norm": 112.98107824087501,
+    "relative": 0.0783270736221322,
+    "largest": 0.0482783317565918,
+    "elements_changed": 0.9110718978078742,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.0037023945035305527,
+    "top_rows": 0.02965871537310886,
+    "top_rows_n": 25,
+    "top_col": 0.0005820881992662477,
+    "top_cols": 0.027862707394489063,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.20.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.20.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.614089316178553,
+    "base_norm": 68.57097132485934,
+    "relative": 0.0818726818026457,
+    "largest": 0.04443025588989258,
+    "elements_changed": 0.9295729637145996,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.0031592315100326908,
+    "top_rows": 0.031135822349342892,
+    "top_rows_n": 25,
+    "top_col": 0.0014259770156647604,
+    "top_cols": 0.03434973733018368,
+    "top_cols_n": 40,
+    "rank": 2121,
+    "first_share": 0.14916381866142633,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.21.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.869121308002356,
+    "base_norm": 113.8566336029744,
+    "relative": 0.03398239685791376,
+    "largest": 0.021209716796875,
+    "elements_changed": 0.7742474606162624,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.004814183842530632,
+    "top_rows": 0.06131070457474516,
+    "top_rows_n": 25,
+    "top_col": 0.002158910830878397,
+    "top_cols": 0.0699597522655129,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.21.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.21.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.765938943191619,
+    "base_norm": 70.126794767841,
+    "relative": 0.0822216238782923,
+    "largest": 0.05221080780029297,
+    "elements_changed": 0.9296022415161133,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2552,
+    "cols_changed": 4096,
+    "top_row": 0.0032900002971536155,
+    "top_rows": 0.03401988752053046,
+    "top_rows_n": 25,
+    "top_col": 0.0019856624141139714,
+    "top_cols": 0.04211806542051468,
+    "top_cols_n": 40,
+    "rank": 2117,
+    "first_share": 0.15655981158076637,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.22.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.882037163249016,
+    "base_norm": 114.34622570611336,
+    "relative": 0.07767669731467274,
+    "largest": 0.046382904052734375,
+    "elements_changed": 0.9086360329075863,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2555,
+    "cols_changed": 9728,
+    "top_row": 0.0035841072215753713,
+    "top_rows": 0.02989147858471644,
+    "top_rows_n": 25,
+    "top_col": 0.0007974021656965291,
+    "top_cols": 0.025719843600031822,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.22.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.22.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.97216640292079,
+    "base_norm": 72.54234596528667,
+    "relative": 0.08232662348386996,
+    "largest": 0.03722047805786133,
+    "elements_changed": 0.9301874160766601,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.002993195248028869,
+    "top_rows": 0.03280159388385805,
+    "top_rows_n": 25,
+    "top_col": 0.002180988761005543,
+    "top_cols": 0.03656368627890191,
+    "top_cols_n": 40,
+    "rank": 2123,
+    "first_share": 0.15370000885278112,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.23.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.855175437042254,
+    "base_norm": 115.0161229315711,
+    "relative": 0.0769907314847558,
+    "largest": 0.05139970779418945,
+    "elements_changed": 0.9076629638671875,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.0029156814916781624,
+    "top_rows": 0.028471890290420195,
+    "top_rows_n": 25,
+    "top_col": 0.00046439017482980647,
+    "top_cols": 0.024841229692549645,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.23.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.23.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.8844365357227515,
+    "base_norm": 73.72183208745635,
+    "relative": 0.07981945604311669,
+    "largest": 0.03993082046508789,
+    "elements_changed": 0.9251319885253906,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2553,
+    "cols_changed": 4096,
+    "top_row": 0.0029446040819916044,
+    "top_rows": 0.033619373525079474,
+    "top_rows_n": 25,
+    "top_col": 0.0016353268595093418,
+    "top_cols": 0.03334692531920409,
+    "top_cols_n": 40,
+    "rank": 2120,
+    "first_share": 0.13848449525256665,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.24.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.7180371336199647,
+    "base_norm": 115.99971604483808,
+    "relative": 0.03205212271539362,
+    "largest": 0.016937255859375,
+    "elements_changed": 0.7620338841488487,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2555,
+    "cols_changed": 9728,
+    "top_row": 0.004297200934003048,
+    "top_rows": 0.05825166778507694,
+    "top_rows_n": 25,
+    "top_col": 0.0011518547088165418,
+    "top_cols": 0.05552857299129197,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.24.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.24.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.852280041689805,
+    "base_norm": 72.74722910128263,
+    "relative": 0.08044677596643501,
+    "largest": 0.02269577980041504,
+    "elements_changed": 0.9240655899047852,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2542,
+    "cols_changed": 4096,
+    "top_row": 0.0023392370830462744,
+    "top_rows": 0.029502096777027878,
+    "top_rows_n": 25,
+    "top_col": 0.0013919491468567492,
+    "top_cols": 0.0291670558989508,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.13980026290263345,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.25.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.70375160310343,
+    "base_norm": 116.46456960496664,
+    "relative": 0.07473304226878162,
+    "largest": 0.04493236541748047,
+    "elements_changed": 0.9007604900159334,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.0024232742735371456,
+    "top_rows": 0.027260020320985682,
+    "top_rows_n": 25,
+    "top_col": 0.00036629944346236275,
+    "top_cols": 0.023213222204203316,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.25.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.25.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.998175687931285,
+    "base_norm": 74.37449848712237,
+    "relative": 0.08064828415575595,
+    "largest": 0.02712273597717285,
+    "elements_changed": 0.9259293556213379,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2548,
+    "cols_changed": 4096,
+    "top_row": 0.0022718604442480963,
+    "top_rows": 0.0293260041868299,
+    "top_rows_n": 25,
+    "top_col": 0.0011444309302077666,
+    "top_cols": 0.027515097538162225,
+    "top_cols_n": 40,
+    "rank": 2130,
+    "first_share": 0.13718963456482708,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.26.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.765739061079277,
+    "base_norm": 117.89891669645566,
+    "relative": 0.07434961496421279,
+    "largest": 0.04962730407714844,
+    "elements_changed": 0.9018662302117598,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2550,
+    "cols_changed": 9728,
+    "top_row": 0.002681700854758701,
+    "top_rows": 0.02729511928102162,
+    "top_rows_n": 25,
+    "top_col": 0.0003271956790921512,
+    "top_cols": 0.02286843646883485,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.26.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.26.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.9651972650646785,
+    "base_norm": 72.76658326707359,
+    "relative": 0.08197715211075318,
+    "largest": 0.025155067443847656,
+    "elements_changed": 0.9276310920715332,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2546,
+    "cols_changed": 4096,
+    "top_row": 0.0022835680904935065,
+    "top_rows": 0.030214875823418315,
+    "top_rows_n": 25,
+    "top_col": 0.0010392343043042135,
+    "top_cols": 0.026289883940954415,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.14453670282524145,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.27.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.7099514051286717,
+    "base_norm": 119.26841477142975,
+    "relative": 0.031105900185212948,
+    "largest": 0.013971924781799316,
+    "elements_changed": 0.7572713751541941,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.0040421075425211,
+    "top_rows": 0.05655419808712833,
+    "top_rows_n": 25,
+    "top_col": 0.0019277853523185374,
+    "top_cols": 0.056271322571466595,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.27.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.27.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.832007453576282,
+    "base_norm": 72.45235764700624,
+    "relative": 0.08049437786400679,
+    "largest": 0.034223079681396484,
+    "elements_changed": 0.9259799957275391,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2545,
+    "cols_changed": 4096,
+    "top_row": 0.002286002903629235,
+    "top_rows": 0.030572882541882566,
+    "top_rows_n": 25,
+    "top_col": 0.0011529711034355137,
+    "top_cols": 0.02651237913977164,
+    "top_cols_n": 40,
+    "rank": 2133,
+    "first_share": 0.14049709709406805,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.28.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.78958568243765,
+    "base_norm": 120.63891222720584,
+    "relative": 0.0728586284488685,
+    "largest": 0.043478965759277344,
+    "elements_changed": 0.8983629327071341,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.0023448227623703616,
+    "top_rows": 0.026719996874361274,
+    "top_rows_n": 25,
+    "top_col": 0.0003628331685660735,
+    "top_cols": 0.022493328365504165,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.28.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.28.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 5.997179703889099,
+    "base_norm": 75.26208551934133,
+    "relative": 0.07968394261872941,
+    "largest": 0.0216064453125,
+    "elements_changed": 0.9214181900024414,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2545,
+    "cols_changed": 4096,
+    "top_row": 0.0027094788937286106,
+    "top_rows": 0.028663609737851325,
+    "top_rows_n": 25,
+    "top_col": 0.0012001850994533241,
+    "top_cols": 0.02624175694892129,
+    "top_cols_n": 40,
+    "rank": 2129,
+    "first_share": 0.130827899830532,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.29.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.attn_v.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.ffn_down.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 14008320,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 8.853728534769235,
+    "base_norm": 122.64836877230586,
+    "relative": 0.0721879028917702,
+    "largest": 0.033634185791015625,
+    "elements_changed": 0.8967532509251644,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2550,
+    "cols_changed": 9728,
+    "top_row": 0.002508014259980111,
+    "top_rows": 0.02712047195024562,
+    "top_rows_n": 25,
+    "top_col": 0.00038595058730946606,
+    "top_cols": 0.02287777070016448,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.29.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.29.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.0247004475765635,
+    "base_norm": 74.6251819205625,
+    "relative": 0.08073280751247985,
+    "largest": 0.02384471893310547,
+    "elements_changed": 0.9237826347351075,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2549,
+    "cols_changed": 4096,
+    "top_row": 0.0028196975656738102,
+    "top_rows": 0.029986284357901745,
+    "top_rows_n": 25,
+    "top_col": 0.0010098841717929871,
+    "top_cols": 0.02771146399132844,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.14198575418816686,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.30.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.692558937081977,
+    "base_norm": 124.2341143263186,
+    "relative": 0.029722584308710446,
+    "largest": 0.0221710205078125,
+    "elements_changed": 0.7514903018349095,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.004000796349920885,
+    "top_rows": 0.05420548510922075,
+    "top_rows_n": 25,
+    "top_col": 0.0009279986060282391,
+    "top_cols": 0.05006036056558757,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.30.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.30.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.10718272337542,
+    "base_norm": 76.84362905600936,
+    "relative": 0.07947545942844592,
+    "largest": 0.027637481689453125,
+    "elements_changed": 0.920932674407959,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2546,
+    "cols_changed": 4096,
+    "top_row": 0.003067550128175877,
+    "top_rows": 0.029793747351734238,
+    "top_rows_n": 25,
+    "top_col": 0.00074276978901085,
+    "top_cols": 0.023959615262774698,
+    "top_cols_n": 40,
+    "rank": 2129,
+    "first_share": 0.1302882813982632,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.31.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.716175887774002,
+    "base_norm": 126.65195303713908,
+    "relative": 0.02934163902458165,
+    "largest": 0.016204833984375,
+    "elements_changed": 0.7501401800858347,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.003948711047034318,
+    "top_rows": 0.05339232647144013,
+    "top_rows_n": 25,
+    "top_col": 0.0009188683504948648,
+    "top_cols": 0.04946203501763629,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.31.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.31.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.039461894949622,
+    "base_norm": 76.70161573826857,
+    "relative": 0.07873969585671148,
+    "largest": 0.04127645492553711,
+    "elements_changed": 0.9197102546691894,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.0032750405196553035,
+    "top_rows": 0.028644553184609983,
+    "top_rows_n": 25,
+    "top_col": 0.0008591279192319655,
+    "top_cols": 0.025259348325386146,
+    "top_cols_n": 40,
+    "rank": 2127,
+    "first_share": 0.1266004581175962,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.32.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.658829657542278,
+    "base_norm": 126.78175960563188,
+    "relative": 0.028859274937683907,
+    "largest": 0.021026611328125,
+    "elements_changed": 0.7419522737201891,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2554,
+    "cols_changed": 9728,
+    "top_row": 0.003949379090658293,
+    "top_rows": 0.052336719444848606,
+    "top_rows_n": 25,
+    "top_col": 0.001201785244436121,
+    "top_cols": 0.04946338023576287,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.32.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.32.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.322318526399212,
+    "base_norm": 79.95681223391384,
+    "relative": 0.07907166818886244,
+    "largest": 0.048305511474609375,
+    "elements_changed": 0.9206911087036133,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2548,
+    "cols_changed": 4096,
+    "top_row": 0.0033048759828430228,
+    "top_rows": 0.02887284550948443,
+    "top_rows_n": 25,
+    "top_col": 0.0008102345374996711,
+    "top_cols": 0.024710679096982522,
+    "top_cols_n": 40,
+    "rank": 2131,
+    "first_share": 0.12789006090235905,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.33.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.5805766435647595,
+    "base_norm": 125.36513994096396,
+    "relative": 0.02856118252052284,
+    "largest": 0.01724839210510254,
+    "elements_changed": 0.7331639741596423,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2551,
+    "cols_changed": 9728,
+    "top_row": 0.003996973373651963,
+    "top_rows": 0.05205215388564726,
+    "top_rows_n": 25,
+    "top_col": 0.00102388862744745,
+    "top_cols": 0.051461920399631884,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.33.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.33.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.260810974642535,
+    "base_norm": 78.07924743134862,
+    "relative": 0.0801853396467143,
+    "largest": 0.03950357437133789,
+    "elements_changed": 0.9213887214660644,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2547,
+    "cols_changed": 4096,
+    "top_row": 0.004095137861744883,
+    "top_rows": 0.04053772022654253,
+    "top_rows_n": 25,
+    "top_col": 0.0009601800336030896,
+    "top_cols": 0.026475048672802516,
+    "top_cols_n": 40,
+    "rank": 2129,
+    "first_share": 0.13492209624984558,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.34.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.3872800321545298,
+    "base_norm": 118.50902826504539,
+    "relative": 0.02858246398391589,
+    "largest": 0.024169921875,
+    "elements_changed": 0.7310095536081415,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2553,
+    "cols_changed": 9728,
+    "top_row": 0.004476403273477755,
+    "top_rows": 0.05568006805544234,
+    "top_rows_n": 25,
+    "top_col": 0.0007827765690975565,
+    "top_cols": 0.04755215241675446,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.34.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.34.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_k.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 1474560,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_k_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_output.weight",
+   "status": "changed",
+   "type": "Q4_K",
+   "dims": [
+    4096,
+    2560
+   ],
+   "bytes": 5898240,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 6.089742948777762,
+    "base_norm": 75.45155333501847,
+    "relative": 0.0807106372182718,
+    "largest": 0.06074237823486328,
+    "elements_changed": 0.9256988525390625,
+    "rows": 2560,
+    "cols": 4096,
+    "rows_changed": 2552,
+    "cols_changed": 4096,
+    "top_row": 0.004782296875631068,
+    "top_rows": 0.041579480543921514,
+    "top_rows_n": 25,
+    "top_col": 0.0009099842116318344,
+    "top_cols": 0.02558900856886819,
+    "top_cols_n": 40,
+    "rank": 2130,
+    "first_share": 0.1418698805636545,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.35.attn_q.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    4096
+   ],
+   "bytes": 5898240,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_q_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    128
+   ],
+   "bytes": 512,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.attn_v.weight",
+   "status": "same",
+   "type": "Q6_K",
+   "dims": [
+    2560,
+    1024
+   ],
+   "bytes": 2150400,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.ffn_down.weight",
+   "status": "changed",
+   "type": "Q6_K",
+   "dims": [
+    9728,
+    2560
+   ],
+   "bytes": 20428800,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 3.309107467646566,
+    "base_norm": 113.54899914337243,
+    "relative": 0.0291425507279754,
+    "largest": 0.0186767578125,
+    "elements_changed": 0.7325100948936061,
+    "rows": 2560,
+    "cols": 9728,
+    "rows_changed": 2552,
+    "cols_changed": 9728,
+    "top_row": 0.0047032086185052144,
+    "top_rows": 0.054738438042612976,
+    "top_rows_n": 25,
+    "top_col": 0.001029610935014581,
+    "top_cols": 0.05198930444517925,
+    "top_cols_n": 97,
+    "rank": null,
+    "first_share": null,
+    "rank_note": "rank not computed (too large)",
+    "hints": [],
+    "hint": "not in few rows or columns; rank not computed (too large)"
+   }
+  },
+  {
+   "name": "blk.35.ffn_gate.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.ffn_norm.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    2560
+   ],
+   "bytes": 10240,
+   "swappable": false
+  },
+  {
+   "name": "blk.35.ffn_up.weight",
+   "status": "same",
+   "type": "Q4_K",
+   "dims": [
+    2560,
+    9728
+   ],
+   "bytes": 14008320,
+   "swappable": false
+  }
+ ],
+ "by_layer": [
+  {
+   "group": 0,
+   "tensors": 11,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": 1,
+   "tensors": 11,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": 2,
+   "tensors": 11,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": 3,
+   "tensors": 11,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": 4,
+   "tensors": 11,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.08051289350777809
+  },
+  {
+   "group": 5,
+   "tensors": 11,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.0809399584445989
+  },
+  {
+   "group": 6,
+   "tensors": 11,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.08003193863106013
+  },
+  {
+   "group": 7,
+   "tensors": 11,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.08066190890896191
+  },
+  {
+   "group": 8,
+   "tensors": 11,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.08074918845013829
+  },
+  {
+   "group": 9,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.05108307354845034
+  },
+  {
+   "group": 10,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.0743451145484719
+  },
+  {
+   "group": 11,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07499258900773056
+  },
+  {
+   "group": 12,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.05095610585596655
+  },
+  {
+   "group": 13,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07542918871653762
+  },
+  {
+   "group": 14,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07727499265692742
+  },
+  {
+   "group": 15,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.050307073794760696
+  },
+  {
+   "group": 16,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07992556863468463
+  },
+  {
+   "group": 17,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07986332031322153
+  },
+  {
+   "group": 18,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.0559776431111216
+  },
+  {
+   "group": 19,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.08085273733845606
+  },
+  {
+   "group": 20,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07967686988066056
+  },
+  {
+   "group": 21,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.05129915910026249
+  },
+  {
+   "group": 22,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07894489721736614
+  },
+  {
+   "group": 23,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07854618510728821
+  },
+  {
+   "group": 24,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.050643415632641416
+  },
+  {
+   "group": 25,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07637981468066377
+  },
+  {
+   "group": 26,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.07619566854064794
+  },
+  {
+   "group": 27,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.050279696074765394
+  },
+  {
+   "group": 28,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.0749584929736146
+  },
+  {
+   "group": 29,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.0743136044405549
+  },
+  {
+   "group": 30,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.04875829431981731
+  },
+  {
+   "group": 31,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.04825792033576512
+  },
+  {
+   "group": 32,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.04765422161706928
+  },
+  {
+   "group": 33,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.04886472819183194
+  },
+  {
+   "group": 34,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.05015839429184653
+  },
+  {
+   "group": 35,
+   "tensors": 11,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.050837362920399067
+  },
+  {
+   "group": "outside",
+   "tensors": 2,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  }
+ ],
+ "by_kind": [
+  {
+   "group": "output_norm.weight",
+   "tensors": 1,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "token_embd.weight",
+   "tensors": 1,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_k.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_k_norm.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_norm.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_output.weight",
+   "tensors": 36,
+   "changed": 32,
+   "measured": 32,
+   "other": 0,
+   "relative": 0.08112200151169013
+  },
+  {
+   "group": "attn_q.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_q_norm.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn_v.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "ffn_down.weight",
+   "tensors": 36,
+   "changed": 27,
+   "measured": 27,
+   "other": 0,
+   "relative": 0.05779645177521381
+  },
+  {
+   "group": "ffn_gate.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "ffn_norm.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "ffn_up.weight",
+   "tensors": 36,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  }
+ ]
+}

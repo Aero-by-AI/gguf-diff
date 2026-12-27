@@ -1,0 +1,24 @@
+21 suspect tensors in 252 examined.
+None with a score over 75, the range of gross damage.
+
+Suspect tensors, highest score first (the limit is 6)
+      59.3  blk.2.ffn_down.weight  Q6_K  many exact zeros
+      42.2  blk.1.ffn_up.weight  Q4_K  row sizes do not follow the profile of the family
+      42.1  blk.2.ffn_up.weight  Q4_K  row sizes do not follow the profile of the family
+      29.4  blk.3.ffn_up.weight  Q4_K  row sizes do not follow the profile of the family
+      21.6  blk.35.ffn_up.weight  Q4_K  too much (or too little) energy in the strongest direction
+      21.1  blk.2.ffn_gate.weight  Q4_K  row sizes do not follow the profile of the family
+      20.9  blk.1.ffn_down.weight  Q6_K  column sizes do not follow the profile of the family
+      18.9  blk.0.ffn_up.weight  Q4_K  the weakest direction is much smaller than the middle one
+      18.5  blk.3.ffn_down.weight  Q6_K  column sizes do not follow the profile of the family
+      16.6  blk.1.ffn_gate.weight  Q4_K  row sizes do not follow the profile of the family
+      15.5  blk.5.attn_v.weight  Q4_K  the weakest direction is much smaller than the middle one
+      14.9  blk.3.ffn_gate.weight  Q4_K  row sizes do not follow the profile of the family
+      13.6  blk.34.ffn_up.weight  Q4_K  too much (or too little) energy in the strongest direction
+      12.7  blk.1.attn_k.weight  Q4_K  the weakest direction is much smaller than the next one (sign of a removed direction)
+      12.4  blk.7.attn_q.weight  Q4_K  the weakest direction is much smaller than the next one (sign of a removed direction)
+  ... and 6 more (see --out or --html)
+
+146 tensors not examined
+       144  not a 2-D matrix
+         2  outside the layers: no family to compare with
