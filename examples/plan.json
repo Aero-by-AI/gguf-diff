@@ -1,0 +1,35 @@
+{
+ "base": "examples/base.gguf",
+ "variant": "examples/variant.gguf",
+ "swappable": [
+  "blk.0.attn.weight",
+  "blk.1.ffn.weight",
+  "blk.2.attn.weight"
+ ],
+ "by_layer": {
+  "0": [
+   "blk.0.attn.weight"
+  ],
+  "1": [
+   "blk.1.ffn.weight"
+  ],
+  "2": [
+   "blk.2.attn.weight"
+  ]
+ },
+ "by_kind": {
+  "attn.weight": [
+   "blk.0.attn.weight",
+   "blk.2.attn.weight"
+  ],
+  "ffn.weight": [
+   "blk.1.ffn.weight"
+  ]
+ },
+ "not_swappable": [
+  {
+   "name": "blk.3.ffn.weight",
+   "status": "type_differs"
+  }
+ ]
+}

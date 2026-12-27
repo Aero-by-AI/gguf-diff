@@ -1,0 +1,292 @@
+{
+ "base": "examples/base.gguf",
+ "variant": "examples/variant.gguf",
+ "identical": false,
+ "counts": {
+  "same": 6,
+  "changed": 3,
+  "type_differs": 1
+ },
+ "metadata": [
+  {
+   "key": "tokenizer.chat_template",
+   "status": "differs",
+   "base": "User: {q}",
+   "variant": "Question: {q}"
+  }
+ ],
+ "warnings": [
+  "The chat template differs (tokenizer.chat_template): a difference in behaviour may not come from the weights."
+ ],
+ "max_svd": 16000000,
+ "tensors": [
+  {
+   "name": "token_embd.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    64,
+    16
+   ],
+   "bytes": 4096,
+   "swappable": false
+  },
+  {
+   "name": "blk.0.attn.weight",
+   "status": "changed",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 1.4915001317130199,
+    "base_norm": 6.4108683824009995,
+    "relative": 0.23265180982461894,
+    "largest": 0.1222800649702549,
+    "elements_changed": 1.0,
+    "rows": 64,
+    "cols": 64,
+    "rows_changed": 64,
+    "cols_changed": 64,
+    "top_row": 0.09679442072145261,
+    "top_rows": 0.09679442072145261,
+    "top_rows_n": 1,
+    "top_col": 0.06944075592073805,
+    "top_cols": 0.06944075592073805,
+    "top_cols_n": 1,
+    "rank": 1,
+    "first_share": 0.9999999999999764,
+    "rank_note": null,
+    "hints": [
+     "low rank"
+    ],
+    "hint": "low rank"
+   }
+  },
+  {
+   "name": "blk.0.ffn.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.attn.weight",
+   "status": "same",
+   "type": "Q8_0",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 4352,
+   "swappable": false
+  },
+  {
+   "name": "blk.1.ffn.weight",
+   "status": "changed",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 1.118711263193177,
+    "base_norm": 6.3919652930729205,
+    "relative": 0.17501835693719162,
+    "largest": 0.38239508867263794,
+    "elements_changed": 0.015625,
+    "rows": 64,
+    "cols": 64,
+    "rows_changed": 1,
+    "cols_changed": 64,
+    "top_row": 1.0,
+    "top_rows": 1.0,
+    "top_rows_n": 1,
+    "top_col": 0.11683920420217386,
+    "top_cols": 0.11683920420217386,
+    "top_cols_n": 1,
+    "rank": 1,
+    "first_share": 1.0,
+    "rank_note": null,
+    "hints": [
+     "few rows",
+     "low rank"
+    ],
+    "hint": "few rows"
+   }
+  },
+  {
+   "name": "blk.2.attn.weight",
+   "status": "changed",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": true,
+   "change": {
+    "measured": true,
+    "delta_norm": 0.0652769313729539,
+    "base_norm": 6.32082812235301,
+    "relative": 0.010327275178090704,
+    "largest": 0.004731956869363785,
+    "elements_changed": 1.0,
+    "rows": 64,
+    "cols": 64,
+    "rows_changed": 64,
+    "cols_changed": 64,
+    "top_row": 0.023241192747457968,
+    "top_rows": 0.023241192747457968,
+    "top_rows_n": 1,
+    "top_col": 0.022680509785112282,
+    "top_cols": 0.022680509785112282,
+    "top_cols_n": 1,
+    "rank": 50,
+    "first_share": 0.05641054029314807,
+    "rank_note": null,
+    "hints": [],
+    "hint": "spread over the tensor"
+   }
+  },
+  {
+   "name": "blk.2.ffn.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.attn.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 16384,
+   "swappable": false
+  },
+  {
+   "name": "blk.3.ffn.weight",
+   "status": "type_differs",
+   "type": "Q8_0",
+   "dims": [
+    64,
+    64
+   ],
+   "bytes": 4352,
+   "swappable": false,
+   "base_type": "F32",
+   "variant_type": "Q8_0",
+   "change": {
+    "measured": true,
+    "relative": 0.005398421072547917,
+    "expected": 0.005398421072547917,
+    "agreement": "agrees within quantization error"
+   }
+  },
+  {
+   "name": "output.weight",
+   "status": "same",
+   "type": "F32",
+   "dims": [
+    64,
+    16
+   ],
+   "bytes": 4096,
+   "swappable": false
+  }
+ ],
+ "by_layer": [
+  {
+   "group": 0,
+   "tensors": 2,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.23265180982461894
+  },
+  {
+   "group": 1,
+   "tensors": 2,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.17501835693719162
+  },
+  {
+   "group": 2,
+   "tensors": 2,
+   "changed": 1,
+   "measured": 1,
+   "other": 0,
+   "relative": 0.010327275178090702
+  },
+  {
+   "group": 3,
+   "tensors": 2,
+   "changed": 0,
+   "measured": 0,
+   "other": 1,
+   "relative": null
+  },
+  {
+   "group": "outside",
+   "tensors": 2,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  }
+ ],
+ "by_kind": [
+  {
+   "group": "token_embd.weight",
+   "tensors": 1,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  },
+  {
+   "group": "attn.weight",
+   "tensors": 4,
+   "changed": 2,
+   "measured": 2,
+   "other": 0,
+   "relative": 0.16582755401107
+  },
+  {
+   "group": "ffn.weight",
+   "tensors": 4,
+   "changed": 1,
+   "measured": 1,
+   "other": 1,
+   "relative": 0.17501835693719162
+  },
+  {
+   "group": "output.weight",
+   "tensors": 1,
+   "changed": 0,
+   "measured": 0,
+   "other": 0,
+   "relative": null
+  }
+ ]
+}

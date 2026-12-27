@@ -1,0 +1,466 @@
+{
+ "app": "gguf-diff",
+ "mode": "scan",
+ "files": [
+  "examples/damaged.gguf"
+ ],
+ "rule": {
+  "flag_above": 6.0,
+  "floors": {
+   "size": 0.02,
+   "zeros": 0.001,
+   "row_profile": 0.02,
+   "col_profile": 0.02,
+   "last_gap": 0.05,
+   "smallest": 0.05,
+   "tails": 0.02,
+   "strongest": 0.05,
+   "levels": 0.25
+  },
+  "min_layers": 5,
+  "seed": 1,
+  "max_elements": 1000000
+ },
+ "families": [
+  {
+   "family": "attn_output",
+   "type": "Q8_0",
+   "dims": [
+    96,
+    64
+   ],
+   "block": [
+    64,
+    96
+   ],
+   "layers": [
+    {
+     "layer": 0,
+     "name": "blk.0.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.3489815189531889,
+     "feature": "zeros",
+     "flagged": false
+    },
+    {
+     "layer": 1,
+     "name": "blk.1.attn_output.weight",
+     "type": "Q8_0",
+     "score": 2.5524332725204455,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 2,
+     "name": "blk.2.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.105507668483452,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 3,
+     "name": "blk.3.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.5269323807146074,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 4,
+     "name": "blk.4.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.1112992210545514,
+     "feature": "size",
+     "flagged": false
+    },
+    {
+     "layer": 5,
+     "name": "blk.5.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.7559173420314065,
+     "feature": "smallest",
+     "flagged": false
+    },
+    {
+     "layer": 6,
+     "name": "blk.6.attn_output.weight",
+     "type": "Q8_0",
+     "score": 266.9484539172923,
+     "feature": "zeros",
+     "flagged": true
+    },
+    {
+     "layer": 7,
+     "name": "blk.7.attn_output.weight",
+     "type": "Q8_0",
+     "score": 3.471105482372313,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 8,
+     "name": "blk.8.attn_output.weight",
+     "type": "Q8_0",
+     "score": 0.9512685968996473,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 9,
+     "name": "blk.9.attn_output.weight",
+     "type": "Q8_0",
+     "score": 2.9396091033997127,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 10,
+     "name": "blk.10.attn_output.weight",
+     "type": "Q8_0",
+     "score": 2.214000959385851,
+     "feature": "strongest",
+     "flagged": false
+    },
+    {
+     "layer": 11,
+     "name": "blk.11.attn_output.weight",
+     "type": "Q8_0",
+     "score": 1.1072270099840598,
+     "feature": "strongest",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "family": "ffn_down",
+   "type": "Q8_0",
+   "dims": [
+    96,
+    64
+   ],
+   "block": [
+    64,
+    96
+   ],
+   "layers": [
+    {
+     "layer": 0,
+     "name": "blk.0.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 0.7419398354242545,
+     "feature": "zeros",
+     "flagged": false
+    },
+    {
+     "layer": 1,
+     "name": "blk.1.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 1.88028940893348,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 2,
+     "name": "blk.2.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 1.4122820075432307,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 3,
+     "name": "blk.3.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 2187.3524962738907,
+     "feature": "size",
+     "flagged": true
+    },
+    {
+     "layer": 4,
+     "name": "blk.4.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 3.021901272885603,
+     "feature": "smallest",
+     "flagged": false
+    },
+    {
+     "layer": 5,
+     "name": "blk.5.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 0.8648313255925721,
+     "feature": "strongest",
+     "flagged": false
+    },
+    {
+     "layer": 6,
+     "name": "blk.6.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 1.3809347315904286,
+     "feature": "smallest",
+     "flagged": false
+    },
+    {
+     "layer": 7,
+     "name": "blk.7.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 0.8768379873195737,
+     "feature": "zeros",
+     "flagged": false
+    },
+    {
+     "layer": 8,
+     "name": "blk.8.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 667.4959645513796,
+     "feature": "row_profile",
+     "flagged": true
+    },
+    {
+     "layer": 9,
+     "name": "blk.9.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 0.9125997165958832,
+     "feature": "strongest",
+     "flagged": false
+    },
+    {
+     "layer": 10,
+     "name": "blk.10.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 2.5503838953657816,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 11,
+     "name": "blk.11.ffn_down.weight",
+     "type": "Q8_0",
+     "score": 0.9162420371213953,
+     "feature": "tails",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "family": "ffn_up",
+   "type": "Q8_0",
+   "dims": [
+    96,
+    64
+   ],
+   "block": [
+    64,
+    96
+   ],
+   "layers": [
+    {
+     "layer": 0,
+     "name": "blk.0.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 1.1572962455935532,
+     "feature": "strongest",
+     "flagged": false
+    },
+    {
+     "layer": 1,
+     "name": "blk.1.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 0.6342788402583156,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 2,
+     "name": "blk.2.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 0.9360593743786552,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 3,
+     "name": "blk.3.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 1.5023618517731052,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 4,
+     "name": "blk.4.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 3.851387763804498,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 5,
+     "name": "blk.5.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 3.940948147906907,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 6,
+     "name": "blk.6.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 0.4401408324688697,
+     "feature": "tails",
+     "flagged": false
+    },
+    {
+     "layer": 7,
+     "name": "blk.7.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 2.0104030619987023,
+     "feature": "last_gap",
+     "flagged": false
+    },
+    {
+     "layer": 8,
+     "name": "blk.8.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 3.0506345361790013,
+     "feature": "smallest",
+     "flagged": false
+    },
+    {
+     "layer": 9,
+     "name": "blk.9.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 1.46484375,
+     "feature": "zeros",
+     "flagged": false
+    },
+    {
+     "layer": 10,
+     "name": "blk.10.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 1.1947288598072265,
+     "feature": "smallest",
+     "flagged": false
+    },
+    {
+     "layer": 11,
+     "name": "blk.11.ffn_up.weight",
+     "type": "Q8_0",
+     "score": 1.3948754245646422,
+     "feature": "smallest",
+     "flagged": false
+    }
+   ]
+  }
+ ],
+ "examined": 36,
+ "flagged": 3,
+ "not_examined": [
+  {
+   "name": "token_embd.weight",
+   "dims": [
+    96,
+    16
+   ],
+   "type": "F32",
+   "why": "outside the layers: no family to compare with"
+  },
+  {
+   "name": "blk.0.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.1.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.2.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.3.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.4.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.5.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.6.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.7.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.8.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.9.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.10.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  },
+  {
+   "name": "blk.11.attn_norm.weight",
+   "dims": [
+    96
+   ],
+   "type": "F32",
+   "why": "not a 2-D matrix"
+  }
+ ],
+ "seconds": 0.0
+}
