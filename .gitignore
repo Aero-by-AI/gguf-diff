@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+examples/*.gguf
+/*.json
+/*.html
+*.tmp
