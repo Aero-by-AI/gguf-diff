@@ -284,6 +284,7 @@ We did not find one tool that, on quantized GGUF files, gives the per-row and pe
 - [model-debugger](https://github.com/Aero-by-AI/model-debugger): breakpoints for a language model that is already running.
 - [partial-load](https://github.com/Aero-by-AI/partial-load): decide how much of a model is really loaded, while it runs.
 - [eval-mutation](https://github.com/Aero-by-AI/eval-mutation): test your tests by damaging the model on purpose.
+- [Learn AI](https://github.com/Aero-by-AI/Didactic-AI-Tools-Learn-AI): learn how a model works inside, with interactive 3D pages.
 
 ## Credits
 
