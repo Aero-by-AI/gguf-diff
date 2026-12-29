@@ -274,7 +274,7 @@ python tests.py
 
 We did not find one tool that, on quantized GGUF files, gives the per-row and per-rank shape of each tensor's delta and exports a swap plan for a live bisect.
 
-## Other tools by Aero-by-AI
+## Other tools by Josué Iñaki Pico (Aero-by-AI)
 
 - [live-weights](https://github.com/Aero-by-AI/live-weights): edit the weights of a model while it is running.
 - [weight-edits](https://github.com/Aero-by-AI/weight-edits): the editing methods as a small numpy library.
@@ -288,9 +288,9 @@ We did not find one tool that, on quantized GGUF files, gives the per-row and pe
 
 ## Credits
 
-### Made by Aero-by-AI
+### Made by Josué Iñaki Pico (Aero-by-AI)
 
-**gguf-diff** is created and maintained by [Aero-by-AI](https://github.com/Aero-by-AI). The code is our own; no third-party file was copied.
+**gguf-diff** is created and maintained by [Josué Iñaki Pico (Aero-by-AI)](https://github.com/Aero-by-AI). The code is our own; no third-party file was copied.
 
 ### From others
 
@@ -338,4 +338,4 @@ Send more than 0.01 USDT: smaller amounts may not be credited.
 
 ## License
 
-[MIT](LICENSE). Copyright (C) 2026 Aero-by-AI.
+[MIT](LICENSE). Copyright (C) 2026 Josué Iñaki Pico (Aero-by-AI).
