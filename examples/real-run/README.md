@@ -1,5 +1,7 @@
 # The real runs
 
+*Made by exploratory experimentation: expect analogies and invented names next to the technical terms. [About the method](../../README.md#about-the-method)*
+
 One comparison and three scans on real files, made on 27 December 2026 with the code of this repository. The [main README](../../README.md#result-on-real-files) has the results and their limits.
 
 | File | What it is |
